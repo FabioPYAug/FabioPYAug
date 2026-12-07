@@ -2,8 +2,6 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=%23FFFFFF&size=35&center=true&vCenter=true&width=1000&lines=OLÁ,+SEJA+BEM+VINDO+:D&duration=5000)](https://git.io/typing-svg)
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=FabioPYAug&bg_color=FFFFFF&color=000000&line=808080&point=000000&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
 ### LINGUAGENS:
 ![JavaScript](https://img.shields.io/badge/-JavaScript-FFFFFF?style=for-the-badge&logo=javascript&logoColor=F7DF1E&labelColor=FFFFFF)&nbsp;
 ![PHP](https://img.shields.io/badge/-PHP-FFFFFF?style=for-the-badge&logo=php&logoColor=777BB4&labelColor=FFFFFF)&nbsp;
